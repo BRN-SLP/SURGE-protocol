@@ -1,15 +1,15 @@
 {
   "lastProcessedBlock": {
-    "base": 71854485,
-    "op": 52745171,
+    "base": 72195562,
+    "op": 52779269,
     "lisk": 41458964,
-    "zora": 49606442,
-    "ink": 68289593,
-    "mode": 54712480,
-    "world": 38372735,
-    "soneium": 37049278,
-    "unichain": 70440466,
-    "celo": 44008908
+    "zora": 49640539,
+    "ink": 68357786,
+    "mode": 54746576,
+    "world": 38406831,
+    "soneium": 37083375,
+    "unichain": 70508658,
+    "celo": 44077100
   },
   "knownHolders": {
     "base": [
@@ -32,5 +32,5 @@
     "unichain": [],
     "celo": []
   },
-  "lastRunAt": "2026-12-15T00:01:37.325Z"
+  "lastRunAt": "2026-12-15T18:58:09.055Z"
 }
